@@ -24,7 +24,6 @@ FlexiFit Gym wants a database to manage its members, trainers, and fitness progr
 ### ER Diagram:
 <img width="1358" height="922" alt="image" src="https://github.com/user-attachments/assets/3789b60f-b09a-4ee9-b4c8-2e679588a5ce" />
 
-![ER Diagram](er_diagram_fitness.png)
 
 ### Entities and Attributes
 
